@@ -79,6 +79,15 @@ CSV 必需列：`need_id, subject, statement, I, U, R, W, C`（评分取 1/3/5�
 
 方法论综合了 JTBD、Kano、Mom Test、Opportunity Solution Tree、扎根理论编码（codebook / touch test）与商业分析（BABOK 式歧义审查、假设登记簿），并针对"AI 需求分析常见的三种注水"（把方案当需求、把趋势当需求、堆清单不做判断）做了显式防御。
 
+部分机制直接借鉴了以下开源仓库（均为 MIT 或可自由使用许可），在此致谢：
+
+| 仓库 | 借鉴的机制 |
+|---|---|
+| [45ck/business-analysis-skills](https://github.com/45ck/business-analysis-skills) | 追问探针库、歧义标记词表、假设登记簿、证据缺口审查 |
+| [cookiy-ai/user-research-skill](https://github.com/cookiy-ai/user-research-skill) | 编码六要素、批次继承、频次矩阵、Touch Test、矛盾/离群/缺席分析 |
+| [Elsevanderberg1/product-discovery-skills](https://github.com/Elsevanderberg1/product-discovery-skills) | ICP 素材三分类筛选（匹配/不匹配/存疑） |
+| [liangdabiao/market-insight-claude-skill](https://github.com/liangdabiao/market-insight-claude-skill) | 痛点/痒点/爽点识别问句、"真实竞争对手不是同类产品"视角 |
+
 ## License
 
 MIT
