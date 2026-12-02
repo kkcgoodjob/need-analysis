@@ -1,4 +1,4 @@
-# need-analysis
+# need-analysis｜需求分析 · 市场需求发掘 · 简历撰写
 
 需求分析 Agent Skill：把零散的用户反馈、访谈、评论、工单，或一个行业/政策/竞品素材，压成**可决策、可复算、可证伪**的需求清单。用于岗位jd＋简历攥写会有奇效
 
@@ -26,10 +26,10 @@
 
 ```bash
 # Claude Code（个人级）
-git clone https://github.com/kkcgoodjob/need-analysis-skill.git ~/.claude/skills/need-analysis
+git clone https://github.com/kkcgoodjob/need-analysis.git ~/.claude/skills/need-analysis
 
 # 项目级
-git clone https://github.com/kkcgoodjob/need-analysis-skill.git .claude/skills/need-analysis
+git clone https://github.com/kkcgoodjob/need-analysis.git .claude/skills/need-analysis
 ```
 
 其他 Agent 放到对应的 skills 目录即可（如 `.agents/skills/`、`.codex/skills/`）。
@@ -37,7 +37,7 @@ git clone https://github.com/kkcgoodjob/need-analysis-skill.git .claude/skills/n
 **方式二：npx skills**
 
 ```bash
-npx skills add kkcgoodjob/need-analysis-skill
+npx skills add kkcgoodjob/need-analysis
 ```
 
 ## 使用
