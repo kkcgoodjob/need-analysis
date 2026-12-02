@@ -1,6 +1,6 @@
 # need-analysis
 
-需求分析 Agent Skill：把零散的用户反馈、访谈、评论、工单，或一个行业/政策/竞品素材，压成**可决策、可复算、可证伪**的需求清单。
+需求分析 Agent Skill：把零散的用户反馈、访谈、评论、工单，或一个行业/政策/竞品素材，压成**可决策、可复算、可证伪**的需求清单。用于岗位jd＋简历攥写会有奇效
 
 兼容 Claude Code / Codex / Cursor / OpenClaw 等读取 `SKILL.md` 标准的 Agent。
 
